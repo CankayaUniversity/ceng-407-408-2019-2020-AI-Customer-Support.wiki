@@ -8,3 +8,5 @@ Project Work Plan
 | `1 Aralık - 13 Aralık 2019` | Software Design Description |
 | `14 Aralık - 27 Aralık 2019`  | Project Report / Project Tracking Form |
 | `14/15 Ocak 2020`  | Presentation  |
+
+![Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/Screenshot_1.png)
