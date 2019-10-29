@@ -14,6 +14,20 @@ This service is a service where customers can ask the authorities live the probl
 ## What Is CRM?
 ## CRM Usage
 ## Systems And Frameworks
+
+### What Is Jenkins?
+
+Jenkins is a automation tool. Jenkins is often used by organizations to speed up the software development process. Jenkins provides these with build, deploy and test capabilities that can be provided automatically. This tool writen by Java and it is very important for Continuous Integration. Jenkins is already a server-based application and it can run with Apache web server. 
+Since we wanted to do Continuous Development while developing the project, we installed this tool on our own compute engine. In this way, we gave everyone the opportunity to work from anywhere. This tool, which is actively working on our server, automatically builds the site files every time the commit comes and everyone can see the change on live.
+
+### What is jQuery?
+
+JQuery is basicly a JavaScript library that more easy than other JavaScript libraries. Most of biggest companies are using jQuery in development proccess. We choose jQuery to use PHP more dynamically.
+
+### What is Bootstrap?
+
+Bootstrap is a popular CSS Framework that allowing responsive design. We are considering a responsive design in the project and we decided to use this CSS framework. In this way, we plan a system that works well on all platforms.
+
 ## Why Machine Learning?
 Machine learning is an application of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. Machine learning focuses on the development of computer programs that can access data and use it learn for themselves.
 	Data is the lifeblood of all business. Data-driven decisions increasingly make the difference between keeping up with competition or falling further behind. Machine learning can be the key to unlocking the value of corporate and customer data and enacting decisions that keep a company ahead of the competition.  We asked to ourselves, why don't we use the questions and answers asked to companies as data?
