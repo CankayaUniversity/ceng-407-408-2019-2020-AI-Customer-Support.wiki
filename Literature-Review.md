@@ -85,6 +85,15 @@ Machine learning is an application of artificial intelligence (AI) that provides
 
 We've decided to use Natural Language Processing to match issues that are relevant to the questions asked and to direct them to appropriate answers. We have decided that the best algorithm for this is TF-IDF. Machine learning algorithms traditionally work better with numbers, TF-IDF algorithms help them decipher words by allocating them a numerical value or vector. This has been revolutionary for machine learning, especially in fields related to Natural Language Processing such as text analysis.
 
+### Machine Learning Algorithms
+
+Machine learning algorithms can show various success rates depending on the type of data set. It is very difficult to decide exactly which algorithm to use without trying these success rates on the dataset.
+In our research we found that we need to use the following algorithms ;
+
+5 supervised learning techniques- Linear Regression, Logistic Regression, Naïve Bayes, KNN.
+
+3 unsupervised learning techniques- Apriori, K-means, PCA.
+
 
 <a name="web"/>
 
