@@ -10,6 +10,7 @@
   * [What is jQuery?](#jquery)
   * [What is Bootstrap?](#bootstrap)
 * [Why Machine Learning?](#machinelearning)
+* [Algorithms](#algorithms)
 * [Why We Want To Use Web?](#web)
 * [What Is CRM?](#whatiscrm)
   * [CRM Usage?](#whatiscrm)
@@ -75,6 +76,16 @@ Machine learning is an application of artificial intelligence (AI) that provides
 	Data is the lifeblood of all business. Data-driven decisions increasingly make the difference between keeping up with competition or falling further behind. Machine learning can be the key to unlocking the value of corporate and customer data and enacting decisions that keep a company ahead of the competition.  We asked to ourselves, why don't we use the questions and answers asked to companies as data?
 	When companies integrate our system, they will use machine learning in the background so that they can provide automatic answers to customers in the live support system.
         In our project’s machine learning part, we want to use Python as a programming language. In the light of the information we have found from different source throughout our research, 9 out of 10 sources put Python first. The reasons behind our Python decision are the existence of a massive number of frameworks and libraries for machine learning and great source of information on the internet.
+
+<a name="algorithms"/>
+
+## Algorithms
+
+### Text Analysis
+
+We've decided to use Natural Language Processing to match issues that are relevant to the questions asked and to direct them to appropriate answers. We have decided that the best algorithm for this is TF-IDF. Machine learning algorithms traditionally work better with numbers, TF-IDF algorithms help them decipher words by allocating them a numerical value or vector. This has been revolutionary for machine learning, especially in fields related to Natural Language Processing such as text analysis.
+
+
 <a name="web"/>
 
 ## Why We Want To Use Web?
