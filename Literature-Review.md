@@ -29,7 +29,10 @@ We are aiming to create a web system that can be installed on any website. In ou
 ## Why We Choose This Project?
 This service is a service where customers can ask the authorities live the problems they have with the company or the product. Customers receive answers to their questions or seek solutions to their problems. Company officials also try to solve problems. It is a very challenging stage for companies to answer questions in a continuous, uninterrupted, accurate and fast manner. Continuous live support to customers is a very high cost. We will work on a much more practical system to reduce the cost of this service. We want to solve the problems of people in this area easier, faster and more accurately.
 ## What Is CRM?
+
+CRM ,which is called Customer Relationship Management, is a technology for managing all your company’s relationships and interactions with customers[1]. A CRM is important for companies because every customer can have problems with their products or softwares. To make it easy for customers to stay connected with customer service, companies use CRM. But even though we are in nearly 2020, CRMs are not still automated by machines. Our goal is to create a machine learning based AI system that can handle problems by itself without any help from us, humans. 
 ## CRM Usage
+ 
 
 <a name="systemsandframeworks"/>
 
