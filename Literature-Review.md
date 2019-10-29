@@ -4,12 +4,20 @@
 * [Introduction](#introduction)
 * [About Our Project](#about)
 * [Why We Choose This Project](#whythisproject)
-* [Systems And Frameworks](#systemsandframeworks)
 * [About Our Project](#about)
+* [Systems And Frameworks](#systemsandframeworks)
   * [What Is Jenkins?](#jenkins)
   * [What is jQuery?](#jquery)
   * [What is Bootstrap?](#bootstrap)
 * [Why Machine Learning?](#machinelearning)
+* [What Is CRM?](#whatiscrm)
+  * [CRM Usage?](#whatiscrm)
+* [Similar Companies To Our Project](#similarcompanies)
+  * [DigitialGenius](#similarcompanies)
+  * [Maruti Techlabs](#similarcompanies)
+  * [Maruti Techlabs](#similarcompanies)
+* [Why We Want To Use Web?](#web)
+* [References](#references)
 
 <a name="abstract"/>
 
@@ -28,10 +36,13 @@ We are aiming to create a web system that can be installed on any website. In ou
 <a name="whythisproject"/>
 ## Why We Choose This Project?
 This service is a service where customers can ask the authorities live the problems they have with the company or the product. Customers receive answers to their questions or seek solutions to their problems. Company officials also try to solve problems. It is a very challenging stage for companies to answer questions in a continuous, uninterrupted, accurate and fast manner. Continuous live support to customers is a very high cost. We will work on a much more practical system to reduce the cost of this service. We want to solve the problems of people in this area easier, faster and more accurately.
+
+<a name="whatiscrm"/>
+
 ## What Is CRM?
 
 CRM ,which is called Customer Relationship Management, is a technology for managing all your company’s relationships and interactions with customers[1]. A CRM is important for companies because every customer can have problems with their products or softwares. To make it easy for customers to stay connected with customer service, companies use CRM. But even though we are in nearly 2020, CRMs are not still automated by machines. Our goal is to create a machine learning based AI system that can handle problems by itself without any help from us, humans. 
-## CRM Usage
+### CRM Usage
 
 There are many companies[2] that provides CRM programs for other companies. Many of them are using “Ticketing System” that is mailing to the customer service via CRM program. We are not aiming to create a ticketing program, instead we want a support system that can be used publicly. Like a form, people can interract with other problems and say they have the same problem or offer another solution. 
 
@@ -64,9 +75,11 @@ Machine learning is an application of artificial intelligence (AI) that provides
 	When companies integrate our system, they will use machine learning in the background so that they can provide automatic answers to customers in the live support system.
 	In our project’s machine learning part, we want to use Python as a programming language. In the light of the information we have found from different source throughout our research, 9 out of 10 sources put Python first. The reasons behind our Python decision are the existence of a massive number of frameworks and libraries for machine learning and great source of information on the internet.
 
+<a name="similarcompanies"/>
+
 ## Similar Companies To Our Project
 
-Company Name : DigitialGenius
+### Company Name : DigitialGenius
 
  Link : https://www.digitalgenius.com/ 
 
@@ -74,14 +87,14 @@ Customer Service Automation Platform
 DigitalGenius is an AI platform that uses speech in autopilot to understand conversations, automate repetitive processes. How to use DigitalGenius in customer support operation DigitalGenius is installed as an application to your existing customer service software. Connects your CRM to our AI platform; then train your first buy model and start answering the given questions. Once DigitalGenius is configured and the model is self-taught, you can add it to your agents and start automating incoming queries from start to finish.
 
 
-Company Name : Maruti Techlabs
+### Company Name : Maruti Techlabs
 
 Link : https://marutitech.com/ 
 
 Wotnot is a chat creation platform that creates intelligent, identifiable bots for your company. WotNot enables your company to automate interactions with your users, obtain information, and manage multiple communication channels. Increases your sales and marketing support with virtual assistant.
 
 
-Company Name : LivePerson
+### Company Name : LivePerson
 
  Link : https://www.liveperson.com/
 
@@ -89,12 +102,14 @@ LivePerson is a company that is  focused on AI-based Technologies such as chatbo
 Messaging channels are an interface between customers and brands via an AI chatbot and makes it easy to find products and purchasing.
 AI-powered bots are simply a chatbot creation program that you can automate up to %70 of messaging conversations on your website, SMS, Facebook Messenger, WhatsApp etc.
 
-
+<a name="web"/>
 
 ## Why We Want To Use Web?
 Web development has been improving since its founding. Every company, small businesses, artisans need websites. Also, with the development of the technology sector, serving the customer easily and succesfully has become even more important. As you can see Web Development and Customer Services are non-ending industries. With the help of internet, we aim to reach as many people as we can.
 	
 In our project’s web part, we will be using PHP, Python, JavaScript, HTML and CSS as programming languages. HTML, CSS and JavaScript are must programming languages for web development. We will use Python for machine learning program as we mentioned earlier. Also, PHP offers a great database management, dynamic and fast usage. In addition, PHP has a big source of information. 
+
+<a name="references"/>
 
 ## References
 
