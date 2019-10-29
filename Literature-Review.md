@@ -58,6 +58,32 @@ Machine learning is an application of artificial intelligence (AI) that provides
 	In our project’s machine learning part, we want to use Python as a programming language. In the light of the information we have found from different source throughout our research, 9 out of 10 sources put Python first. The reasons behind our Python decision are the existence of a massive number of frameworks and libraries for machine learning and great source of information on the internet.
 
 ## Similar Companies To Our Project
+
+Company Name : DigitialGenius
+
+ Link : https://www.digitalgenius.com/ 
+
+Customer Service Automation Platform 
+DigitalGenius is an AI platform that uses speech in autopilot to understand conversations, automate repetitive processes. How to use DigitalGenius in customer support operation DigitalGenius is installed as an application to your existing customer service software. Connects your CRM to our AI platform; then train your first buy model and start answering the given questions. Once DigitalGenius is configured and the model is self-taught, you can add it to your agents and start automating incoming queries from start to finish.
+
+
+Company Name : Maruti Techlabs
+
+Link : https://marutitech.com/ 
+
+Wotnot is a chat creation platform that creates intelligent, identifiable bots for your company. WotNot enables your company to automate interactions with your users, obtain information, and manage multiple communication channels. Increases your sales and marketing support with virtual assistant.
+
+
+Company Name : LivePerson
+
+ Link : https://www.liveperson.com/
+
+LivePerson is a company that is  focused on AI-based Technologies such as chatbot and messaging platforms.  LivePerson company has 2 main products which are AI-powered Bots and Messaging Channels.
+Messaging channels are an interface between customers and brands via an AI chatbot and makes it easy to find products and purchasing.
+AI-powered bots are simply a chatbot creation program that you can automate up to %70 of messaging conversations on your website, SMS, Facebook Messenger, WhatsApp etc.
+
+
+
 ## Why We Want To Use Web?
 Web development has been improving since its founding. Every company, small businesses, artisans need websites. Also, with the development of the technology sector, serving the customer easily and succesfully has become even more important. As you can see Web Development and Customer Services are non-ending industries. With the help of internet, we aim to reach as many people as we can.
 	
