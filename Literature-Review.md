@@ -17,6 +17,10 @@ This service is a service where customers can ask the authorities live the probl
 ## Why Machine Learning
 ## Similar Companies To Our Project
 ## Why We Want To Use Web?
+Web development has been improving since its founding. Every company, small businesses, artisans need websites. Also, with the development of the technology sector, serving the customer easily and succesfully has become even more important. As you can see Web Development and Customer Services are non-ending industries. With the help of internet, we aim to reach as many people as we can.
+	
+In our project’s web part, we will be using PHP, Python, JavaScript, HTML and CSS as programming languages. HTML, CSS and JavaScript are must programming languages for web development. We will use Python for machine learning program as we mentioned earlier. Also, PHP offers a great database management, dynamic and fast usage. In addition, PHP has a big source of information. 
+
 ## References
 
 
