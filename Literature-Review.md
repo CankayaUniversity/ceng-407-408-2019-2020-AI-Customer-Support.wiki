@@ -8,7 +8,9 @@ Our system, which can be installed automatically, will not require any code info
 
 In this literature research, we will investigate the following subjects; **live support systems, artificial intelligence, machine learning, deep learning, web development, related computer issues, etc.**
 ## About Our Project
+We are aiming to create a web system that can be installed on any website. In our system, we will be creating a customer support system which is machine learning based program that can train itself according to the questions asked and also answers given by the non-machine (human) supporters. For every website, our program will have its’ own dataset on the computer it is installed. For every solved issue which means question and its’ true answers at the end (does not matter how many questions asked and true or false answers given between these two), machine learning program will create a model and after a while it will start answering questions instead of non-machine supporters.
 ## Why We Choose This Project?
+This service is a service where customers can ask the authorities live the problems they have with the company or the product. Customers receive answers to their questions or seek solutions to their problems. Company officials also try to solve problems. It is a very challenging stage for companies to answer questions in a continuous, uninterrupted, accurate and fast manner. Continuous live support to customers is a very high cost. We will work on a much more practical system to reduce the cost of this service. We want to solve the problems of people in this area easier, faster and more accurately.
 ## What Is CRM?
 ## CRM Usage
 ## Systems And Frameworks
