@@ -9,6 +9,9 @@
   * [What Is Jenkins?](#jenkins)
   * [What is jQuery?](#jquery)
   * [What is Bootstrap?](#bootstrap)
+* [Why Machine Learning?](#machinelearning)
+
+Why Machine Learning?
 <a name="abstract"/>
 
 ## Abstract
@@ -33,6 +36,7 @@ This service is a service where customers can ask the authorities live the probl
 
 ## Systems And Frameworks
 <a name="jenkins"/>
+
 ### What Is Jenkins?
 
 Jenkins is a automation tool. Jenkins is often used by organizations to speed up the software development process. Jenkins provides these with build, deploy and test capabilities that can be provided automatically. This tool writen by Java and it is very important for Continuous Integration. Jenkins is already a server-based application and it can run with Apache web server. 
@@ -45,6 +49,8 @@ JQuery is basicly a JavaScript library that more easy than other JavaScript libr
 ### What is Bootstrap?
 
 Bootstrap is a popular CSS Framework that allowing responsive design. We are considering a responsive design in the project and we decided to use this CSS framework. In this way, we plan a system that works well on all platforms.
+
+<a name="machinelearning"/>
 
 ## Why Machine Learning?
 Machine learning is an application of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. Machine learning focuses on the development of computer programs that can access data and use it learn for themselves.
