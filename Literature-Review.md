@@ -14,7 +14,12 @@ This service is a service where customers can ask the authorities live the probl
 ## What Is CRM?
 ## CRM Usage
 ## Systems And Frameworks
-## Why Machine Learning
+## Why Machine Learning?
+Machine learning is an application of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. Machine learning focuses on the development of computer programs that can access data and use it learn for themselves.
+	Data is the lifeblood of all business. Data-driven decisions increasingly make the difference between keeping up with competition or falling further behind. Machine learning can be the key to unlocking the value of corporate and customer data and enacting decisions that keep a company ahead of the competition.  We asked to ourselves, why don't we use the questions and answers asked to companies as data?
+	When companies integrate our system, they will use machine learning in the background so that they can provide automatic answers to customers in the live support system.
+	In our project’s machine learning part, we want to use Python as a programming language. In the light of the information we have found from different source throughout our research, 9 out of 10 sources put Python first. The reasons behind our Python decision are the existence of a massive number of frameworks and libraries for machine learning and great source of information on the internet.
+
 ## Similar Companies To Our Project
 ## Why We Want To Use Web?
 Web development has been improving since its founding. Every company, small businesses, artisans need websites. Also, with the development of the technology sector, serving the customer easily and succesfully has become even more important. As you can see Web Development and Customer Services are non-ending industries. With the help of internet, we aim to reach as many people as we can.
