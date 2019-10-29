@@ -32,6 +32,10 @@ This service is a service where customers can ask the authorities live the probl
 
 CRM ,which is called Customer Relationship Management, is a technology for managing all your company’s relationships and interactions with customers[1]. A CRM is important for companies because every customer can have problems with their products or softwares. To make it easy for customers to stay connected with customer service, companies use CRM. But even though we are in nearly 2020, CRMs are not still automated by machines. Our goal is to create a machine learning based AI system that can handle problems by itself without any help from us, humans. 
 ## CRM Usage
+
+There are many companies[2] that provides CRM programs for other companies. Many of them are using “Ticketing System” that is mailing to the customer service via CRM program. We are not aiming to create a ticketing program, instead we want a support system that can be used publicly. Like a form, people can interract with other problems and say they have the same problem or offer another solution. 
+
+The companies we found throughout our search are not using a system that has any artificial intelligence in it and also many companies use CRMs that use Ticketing System which is we don’t want to use. 
  
 
 <a name="systemsandframeworks"/>
@@ -94,6 +98,9 @@ In our project’s web part, we will be using PHP, Python, JavaScript, HTML and 
 
 ## References
 
+[1] https://www.salesforce.com/crm/what-is-crm/#
+
+[2] https://freshdesk.com/tr/ , https://www.zoho.com/desk/ , https://www.salesforce.com/eu/
 
 
 
