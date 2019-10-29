@@ -6,7 +6,7 @@ Nowadays, most successful companies provide customer service. A customer support
 
 Our system, which can be installed automatically, will not require any code information from the users and thus the users will be able to use our system easily. We want to create a machine-integrated forum with robust infrastructure with advanced, easy-to-use panels.
 
-In this literature research, we will investigate the following subjects; live support systems, artificial intelligence, machine learning, deep learning, web development, related computer issues, etc.
+In this literature research, we will investigate the following subjects; **live support systems, artificial intelligence, machine learning, deep learning, web development, related computer issues, etc.**
 ## About Our Project
 ## Why We Choose This Project?
 
