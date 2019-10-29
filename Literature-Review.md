@@ -11,7 +11,6 @@
   * [What is Bootstrap?](#bootstrap)
 * [Why Machine Learning?](#machinelearning)
 
-Why Machine Learning?
 <a name="abstract"/>
 
 ## Abstract
