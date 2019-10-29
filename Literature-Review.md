@@ -9,6 +9,18 @@ Our system, which can be installed automatically, will not require any code info
 In this literature research, we will investigate the following subjects; **live support systems, artificial intelligence, machine learning, deep learning, web development, related computer issues, etc.**
 ## About Our Project
 ## Why We Choose This Project?
+## What Is CRM?
+## CRM Usage
+## Systems And Frameworks
+## Why Machine Learning
+## Similar Companies To Our Project
+## Why We Want To Use Web?
+## References
+
+
+
+
+
 
 
 
