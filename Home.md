@@ -11,4 +11,6 @@ Welcome to the ceng-407-408-2019-2020-AI-Customer-Support wiki!
 ***
 ## Advisor
 * Roya CHOUPANI
-***
+<br>
+   <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/WebPage/roya_image.png?raw=true">
+
