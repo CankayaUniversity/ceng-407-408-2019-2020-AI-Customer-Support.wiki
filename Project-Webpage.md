@@ -7,7 +7,6 @@
 </p>
 <p align="center">
 <b><a href="#">The browser and mobil score given to our website by Google PageSpeed.</a></b>
-<br>
 <img align="left" width="450" height="350" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/WebPage/hiz_testi_mobil.png?raw=true">
 <br><br>
 <img align="left" width="450" height="350" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/WebPage/hiz_testi.png">
