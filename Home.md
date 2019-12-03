@@ -1,4 +1,11 @@
-Welcome to the ceng-407-408-2019-2020-AI-Customer-Support wiki!
+<p align="center">
+  <img width="300" height="300" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/images/mascot.png?raw=true">
+</p>
+
+<p align="center">
+Welcome to the AI-Customer-Support wiki!
+</p>
+
 
 ## Team Members
 * Alperen Sarınay c1511048@student.cankaya.edu.tr
