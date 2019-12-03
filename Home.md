@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="300" height="300" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/images/mascot.png?raw=true">
+  <img width="250" height="250" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/images/mascot.png?raw=true">
 </p>
 
 <p align="center">
