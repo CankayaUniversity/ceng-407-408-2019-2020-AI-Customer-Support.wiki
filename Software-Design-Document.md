@@ -24,10 +24,20 @@
 #### 3.1.1 Administrator Panel Design
 ### 3.2 User Interface
 #### Homepage
-<div align="left">
- <img height="300px" weight="250px" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Homepage.jpg?raw=true"> 
-<img height="300px" weight="250px" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/homepage_mobile.png?raw=true">
-</div>
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Homepage-horz.jpg?raw=true"> 
+
+#### Login
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Login-horz.jpg?raw=true"> 
+
+#### Add Question
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080addquestion-horz.jpg?raw=true"> 
+
+#### Show Question
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080SampleQuestion-horz.jpg?raw=true">
 
 ## References
 
