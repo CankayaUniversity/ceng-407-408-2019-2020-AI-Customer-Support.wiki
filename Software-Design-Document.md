@@ -23,6 +23,9 @@
 #### 3.1.1 User Function Design
 #### 3.1.1 Administrator Panel Design
 ### 3.2 User Interface
+#### Homepage
+ <img height="300px" weight="250px" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Homepage.jpg?raw=true"> <img height="300px" weight="400px" src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/homepage_mobile.png?raw=true">
+
 ## References
 
 
