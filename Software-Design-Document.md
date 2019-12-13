@@ -43,6 +43,10 @@
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Profile-horz.jpg?raw=true">
 
+#### Register
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Register.jpg?raw=true">
+
 ## References
 
 
