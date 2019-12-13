@@ -33,6 +33,9 @@ We're a senior in computer engineering. Because of our interest in artificial in
 #### 2.3.4 Ask Question Page
 #### 2.3.5 Install Page
 ### 2.4 Class Diagram
+
+![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/SDD/ClassDiagram.jpg)
+
 ### 2.5 Activity Diagram
 ## Use Case Realizations
 ### 3.1 AI Customer Support System
