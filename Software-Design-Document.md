@@ -19,6 +19,13 @@
 ## Use Case Realizations
 ### 3.1 AI Customer Support System
 #### 3.1.1 UI Design
+#### 3.1.1 Database Design
+#### 3.1.1 User Function Design
+#### 3.1.1 Administrator Panel Design
+### 3.2 User Interface
+## References
+
+
 
 
 
