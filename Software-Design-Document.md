@@ -25,13 +25,88 @@ We're a senior in computer engineering. Because of our interest in artificial in
 
 ## Design Overview
 ### 2.1 Description of Problem
+
+Nowadays, the use of the Internet has become widespread and most large companies provide their support systems online over the internet. In this sense, we are developing smart support software that they can use without writing code. In addition, users will be answered directly by bots, not people. We will provide this with ai.
+
 ### 2.2 Technologies Used
+Our AI Customer Support system is designed to suit all platforms. In this sense, it is possible to use from mobile, tablets and computers. However, browser and internet connection is required for the devices to be used.
+
+It is recommended that the people who will install our system have domain name and hosting. Because our system is a web-based and online system.
+
 ### 2.3 Architecture design of AI customer support system
 #### 2.3.1 Profile Page
+Summary : Users can change or update their information from their profile (password, username, etc ..). They can also track how many questions they have entered into our system.
+
+Actor : Users
+
+Precondition: User must login.
+
+Basic Sequence: 
+1. User must register if she or he does not have an account.
+2. User must login to the system by entering his or her username and password.
+3. User can update his or her personal information by selecting “Edit” button from profile page.
+4. User must enter new information about himself or herself after clicking “Edit” button and click “Save” button.
+
+Exception : If database is not installed , database connection can be failed.
+
 #### 2.3.2 Question Page
+
+Summary : Users can see question , answer and also comments. In addition users can comment on any question.
+
+Actor : Users
+
+Precondition: None.
+
+Basic Sequence: 
+1. User does not need to login or register for displaying the question page.
+2. User must login to the system to comment on questions.
+3.User can click any tag for displaying related questions with that tag.
+
+Exception : If database is not installed , database connection can be failed.
+
 #### 2.3.3 Home Page
+
+Summary : Users can login, register, search for all questions and apply filter on questions. Also user can go to install page with “install Now” button and go to ask question page with “Ask a Question” button if user is logged in.
+
+Actor : Users
+
+Precondition: None.
+
+Basic Sequence: 
+1. User does not need to login or register for displaying the home page.
+2. User can see question list.
+3. User can login or register.
+
+Exception : If database is not installed , database connection can be failed.
+
 #### 2.3.4 Ask Question Page
+Summary : Users can ask a question and edit the question text.
+
+Actor : Users
+
+Precondition: User must login.
+
+Basic Sequence: 
+1. User must login to the system by entering his or her username and password.
+2. User must enter question title, description, tags and edit description with style button.
+3. User can “Submit” the question.
+
+Exception : If database is not installed , database connection can be failed.
+
 #### 2.3.5 Install Page
+Summary : Admin must enter server name, username, password and database name. Also with the help of checkbox, admin can reset the database.
+
+Actor : Admin
+
+Precondition: Admin must config the config file.
+
+Basic Sequence: 
+1. Admin must config the config file.
+2. Admin must enter server name, username, password and database name.
+3.Admin must click “Register” button.
+
+Exception : None.
+
 ### 2.4 Class Diagram
 
 ![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/SDD/ClassDiagram.jpg)
