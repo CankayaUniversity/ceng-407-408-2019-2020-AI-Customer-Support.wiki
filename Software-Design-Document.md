@@ -23,7 +23,7 @@ The remainder of the document includes design-related information, Requirements 
 ### 1.5 Motivation
 We're a senior in computer engineering. Because of our interest in artificial intelligence and the web sector, we decided to do such a project. In addition, we see that the current position of the web sector in the developing world economy is rising rapidly. Lastly, we can show that Ali Express Company sold 21 billion dollars in the first 6 hours on 11.11.2019[1]. So, we have decided that it is necessary to have support systems that respond automatically in a sector where such high sales figures are achieved.
 
-## Design Overview
+## 2 Design Overview
 ### 2.1 Description of Problem
 
 Nowadays, the use of the Internet has become widespread and most large companies provide their support systems online over the internet. In this sense, we are developing smart support software that they can use without writing code. In addition, users will be answered directly by bots, not people. We will provide this with ai.
@@ -112,38 +112,56 @@ Exception : None.
 ![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/SDD/ClassDiagram.jpg)
 
 ### 2.5 Activity Diagram
-## Use Case Realizations
+## 3 Use Case Realizations
 ### 3.1 AI Customer Support System
 #### 3.1.1 UI Design
 #### 3.1.1 Database Design
 #### 3.1.1 User Function Design
 #### 3.1.1 Administrator Panel Design
 ### 3.2 User Interface
-#### Homepage
+#### 3.2.1 Homepage
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Homepage-horz.jpg?raw=true"> 
 
-#### Login
+On homepage, any user (does not matter if they have account or not) can see featured and popular articles. With search bar, users can search questions by specific keywords across our systems. Also, registered users can ask question with “Ask a Question” button.
+
+#### 3.2.2 Login
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Login-horz.jpg?raw=true"> 
 
-#### Add Question
+Users must fill the “Email address” and “Password” parts. If any of these informations are incorrect, an alert will show up. Also, if user check the “Remember Me On This Computer” checkbox, users will not need to login again anymore until they logout manually. 
+
+#### 3.2.3 Ask A Question
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080addquestion-horz.jpg?raw=true"> 
 
-#### Show Question
+Registered users can ask question on this page. With the buttons, they can edit their question description. Users must fill the Question Title, Description, Tags and Submit.
+
+#### 3.2.4 Show Question
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080SampleQuestion-horz.jpg?raw=true">
 
-#### Profile
+On Question Page, any user (does not matter if they have account or not) can see the related question and tags. Also they can comment on question if comments are allowed. 
+
+#### 3.2.5 Profile
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Profile-horz.jpg?raw=true">
 
-#### Register
+Users can see their personal informations such as First Name, Last Name, Email, Username and Password. Also with “Edit” button, users can edit the corresponding information. In addition, asked question count and profile page can be seen on left.
+
+#### 3.2.6 Register
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Register.jpg?raw=true">
 
-## References
+Register page is designed for non-registered users. Users must fill “First Name”, “Last Name”, “User Name”, “Email address”, “Password” and “Confirm Password” parts. Password and Confirm Password must match. Also registered users can click on “Already Have an Account” button and redirect to login page.
+
+#### 3.2.7 Install
+
+![InstallPage](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/install-horz.jpg)
+
+Install page is only available for administrator. With install page, owners must fill the “Servername”, “Username”, “Password”, “DB Name” and Register. With “Reset Database” checkbox, admins can reset database.
+
+## 4 References
 
 
 
