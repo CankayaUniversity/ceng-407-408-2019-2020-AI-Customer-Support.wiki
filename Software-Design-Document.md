@@ -112,13 +112,48 @@ Exception : None.
 ![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/SDD/ClassDiagram.jpg)
 
 ### 2.5 Activity Diagram
+
+![ActivityDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/SDD/ActivityDiagram.jpeg)
+
 ## 3 Use Case Realizations
+
 ### 3.1 AI Customer Support System
+
+![UseCaseRealizationDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/SDD/UseCaseRealization.jpeg)
+
 #### 3.1.1 UI Design
-#### 3.1.1 Database Design
-#### 3.1.1 User Function Design
-#### 3.1.1 Administrator Panel Design
+
+The User Interface (UI) design is made to explain the interactions between the user / authorized user and the system. The UI design has six sub-systems:
+
+**Register Page:**  Designed for users to register to the system using their personal information.
+(First name, Last name, Username, Email Address, Password)
+
+**Login Page:** Registered users, e-mail addresses and passwords are designed to log in to the system.
+
+**Profile Page:** Designed for allow registered users to view and update their contact information.
+
+**Home Page:** Designed for users to log in, register, search all questions, and filter the questions.
+
+**Install Page:** Designed for users to use the system easily.
+
+**Question Page:** Designed for users to see questions, answers and comments.
+
+**Ask Question Page:** Designed for users to add question.
+
+#### 3.1.2 Database Design
+
+Database Design has been made to ensure that the data required for the operation of the system is stored. Essential for database design: entities, tables and relationships.  We will have four entities: Users, Questions, Comments and Notifications.
+
+#### 3.1.3 User Function Design
+
+Users register to our system after, they will be able to install the customer support system we have prepared for their e-commerce sites. In addition, they will be able to ask any questions or questions they may have about our system on the question page. They will be able to see the questions asked by other users and the automatic answers given by the system we have installed.
+
+#### 3.1.4 Administrator Panel Design
+
+This panel can be only available and accessible for administrators and experts. Administrator panel lets admins to edit a user or question or comment or anything else. Admins can delete questions, ban or suspend personal accounts. Also admins can analyze many statistics such as how many user using the system or type of questions asked by users. 
+
 ### 3.2 User Interface
+
 #### 3.2.1 Homepage
 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Project-View/1920x1080Homepage-horz.jpg?raw=true"> 
