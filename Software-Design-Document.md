@@ -198,6 +198,59 @@ Install page is only available for administrator. With install page, owners must
 
 ## 4 References
 
+[1] https://www.salesforce.com/crm/what-is-crm/ 
+
+[2] https://www.superoffice.com/blog/what-is-crm/
+
+[3] https://freshdesk.com/tr  , https://www.zoho.com/desk/ , https://www.salesforce.com/eu/ 
+
+[4] https://jenkins.io/ 
+
+[5] https://jquery.com/ 
+
+[6] https://getbootstrap.com/ 
+
+[7] https://searchenterpriseai.techtarget.com/definition/machine-learning-ML
+
+[8] https://www.springboard.com/blog/best-programming-language-for-ai/ 
+
+https://www.geeksforgeeks.org/top-5-best-programming-languages-for-artificial-intelligence-field/ 
+
+https://becominghuman.ai/5-best-programming-languages-to-choose-for-developing-innovative-ai-solutions-bac000e00df2 
+
+https://medium.com/duomly-blockchain-online-courses/the-best-programming-language-for-artificial-intelligence-and-machine-learning-538486b462c 
+
+https://www.itproportal.com/features/top-five-programming-languages-for-ai-and-machine-learning-you-should-learn-this-year/ 
+
+https://www.quora.com/What-is-best-programming-language-for-Artificial-Intelligence-projects 
+
+https://existek.com/blog/ai-programming-and-ai-programming-languages/ 
+
+https://www.endivesoftware.com.au/blog/5-best-programming-languages-for-ai-development 
+
+https://www.futureproofing.io/blog/the-5-best-programming-languages-for-ai-development 
+
+https://hub.packtpub.com/top-languages-for-artificial-intelligence-development/ 
+
+[9] https://monkeylearn.com/text-analysis/
+
+[10] https://www.analyticsvidhya.com/blog/2017/09/common-machine-learning-algorithms/
+
+[11] Shai Shalev-Shwartzz-Shai Ben-David, Understanding Machine Learning, pages 123-126
+
+[12] https://towardsdatascience.com/linear-regression-detailed-view-ea73175f6e86
+
+[13]https://towardsdatascience.com/understanding-k-means-clustering-in-machine-learning-6a6e67336aa1
+
+[14]https://www.fullstackacademy.com/blog/nine-best-programming-languages-to-learn-2018
+
+[15] https://www.statista.com/statistics/617136/digital-population-worldwide/
+
+[16] https://www.digitalgenius.com/ 
+
+[17] https://marutitech.com/ 
+
+[18] https://www.liveperson.com/
 
 
 
