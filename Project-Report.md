@@ -1,0 +1,1 @@
+[AI Customer Support System Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/ProjectReport/Project%20Report.pdf)
