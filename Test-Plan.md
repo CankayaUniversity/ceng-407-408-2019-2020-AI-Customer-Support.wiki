@@ -1,0 +1,1 @@
+https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/AICS_Test_Plan_Document.pdf
