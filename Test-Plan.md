@@ -68,8 +68,109 @@ Sessions ends when user press this button . The user exits the system at that mo
 Users can view user information by pressing this button and also change some of their
 information.
 #### 5.1.1.6 Admin Panel (GUI.ADP_BTN)
-#### 5.1.1.6 Admin Panel (GUI.ADP_BTN)
-#### 5.1.1.6 Admin Panel (GUI.ADP_BTN)
-#### 5.1.1.6 Admin Panel (GUI.ADP_BTN)
-#### 5.1.1.6 Admin Panel (GUI.ADP_BTN)
+Administrators can view general and detailed information about the questions.
+5.1.1.7 Categories (GUI.CTGRS_BTN)
+Users view questions about related categories.
+#### 5.1.1.8 Notification (GUI.NOTIF_BTN)
+Users receive notifications about the answers to their questions.
+#### 5.1.1.9 Like (GUI.LIKE_BTN)
+Users can rate all questions.
+#### 5.1.1.10 Dislike (GUI.DLIKE_BTN)
+Users can rate all questions.
+#### 5.1.1.11 Profile Edit (GUI.PROFE_BTN)
+Users can change the user information with this button. 
+#### 5.1.1.12 Admin Panel Install (GUI.ADPIN_BTN)
+With this button, administrators can easily set up the database.
+#### 5.1.1.13 Admin Panel General Settings (GUI.ADPGS_BTN)
+Admins can customize the site information. 
+#### 5.1.1.14 Admin Panel Users (GUI.ADPUR_BTN)
+Admins display a list of all users. They can do things like add and delete new users.
+#### 5.1.1.15 Admin Panel Questions (GUI.ADPQS_BTN)
+Admins can list questions. They display the status (whether it is solved) of questions from
+this list. They can delete questions.
+#### 5.1.1.16 Admin Panel Categories (GUI.ADPCT_BTN)
+Admins can add new categories, delete the category, and list all categories.
+#### 5.1.1.17 Admin Panel Comments (GUI.ADPCM_BTN)
+Admins can delete the comment, and list all comments.
+#### 5.1.1.18 Admin Panel Dashboard (GUI.ADPDB_BTN)
+Administrators can view how many questions are answered, how many questions are solved
+and how many are not.
+#### 5.1.1.19 Question Links (GUI.QLINK_BTN)
+It is a hyperlink that leads to the page of the relevant question.
+#### 5.1.1.20 Question Show More Comments (GUI.QUSCO_BTN)
+By pressing this button they can read more comments about the question.
+#### 5.1.1.21 Question Tags (GUI.QTAGS_BTN)
+A button to display the question with the related tags.
+#### 5.1.1.22 Question Post Answer (GUI.QUPAN_BTN)
+This is the button that allows users to comment.
+
+### 5.1.2 Test Cases
+![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/tc1.PNG)
+![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/tc2.PNG)
+![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/tc3.PNG)
+![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/tc4.PNG)
+
+## 5.2 Database (DBS) 
+### 5.2.1  Subfeatures To Be Tested
+#### 5.2.1.1 Database Queries (DBS.DBQRY)
+This is not a user-side feature. Database queries are handled in backend of our program. 
+### 5.2.2 Test Cases
+![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/5.2.2.PNG)
+## 5.3 Machine Learning Program (MLP) 
+### 5.3.1 Subfeatures To Be Tested 
+#### 5.3.1.1 Cosine Similarity (MLP.COSIM) 
+This is not a user-side feature. Cosine similarity algorithm works on Python script.
+ ### 5.3.2 Test Cases
+![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/5.3.2.PNG)
+# 6.  Detailed Test Cases
+## 6.1 GUI.LOGIN_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.9.PNG?raw=true)
+## 6.2 GUI.RGSTR_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.2.PNG?raw=true)
+## 6.3 GUI.ASAQ_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.3.PNG?raw=true)
+## 6.4 GUI.LOGT_BTN.01 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.4.PNG?raw=true)
+## 6.5 GUI.PROF_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.5.PNG?raw=true)
+## 6.6 GUI.ADP_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.6.PNG?raw=true)
+## 6.7 GUI.CTGRS_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.7.PNG?raw=true)
+## 6.8 GUI.NOTIF_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.8.PNG?raw=true)
+## 6.9 GUI.LIKE_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.9.PNG?raw=true)
+## 6.10 GUI.DLIKE_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.10.PNG?raw=true)
+## 6.11 GUI.PROFE_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.11.PNG?raw=true)
+## 6.12 GUI.ADPIN_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.12.PNG?raw=true)
+## 6.13 GUI.ADPGS_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.13.PNG?raw=true)
+## 6.14 GUI.ADPUS_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.14.PNG?raw=true)
+## 6.15 GUI.ADPQS_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.15.PNG?raw=true)
+## 6.16 GUI.ADPCT_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.16.PNG?raw=true)
+## 6.17 GUI.ADPCM_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.17.PNG?raw=true)
+## 6.18 GUI.ADPDB_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.18.PNG?raw=true)
+## 6.19 GUI.QLINK_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.19.PNG?raw=true)
+## 6.20 GUI.QUSCO_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.20.PNG?raw=true)
+## 6.21 GUI.QTAGS_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.21.PNG?raw=true)
+## 6.22 GUI.QUPAN_BTN.01
+![image](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/ProjectDocuments/Test%20Plan%20Document/6.22.PNG?raw=true)
+
+
+
+
+
+
 
