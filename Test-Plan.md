@@ -5,6 +5,39 @@
   * [1.2 Overview](#Overview) 
   * [1.3 Scope](#scope) 
   * [1.4 Terminology](#terminology) 
+*  [2. FEATURES TO BE TESTED](#2) 
+  * [2.1  Graphical User Interface (GUI)](#2.1)	
+  * [2.2  Database (DBS)](#2.2)
+  * [2.3  Machine Learning Program (MLP)](#2.3)	
+* [3.ITEM PASS/FAIL CRITERIA](#3) 
+  * [3.1 Exit Criteria](#3.1) 
+* [4.REFERENCES](#4)
+* [5.TEST DESIGN SPECIFICATIONS](#5)
+  * [5.1 Graphical User Interface (GUI)](#5.1) 
+    * [5.1.1 Subfeatures To Be Tested](#5.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+      * [5.1.1.1  Login (GUI.LOGIN_BTN)](#5.1.1.1) 
+
+      
+
+
+
+
+
+
+
+
+
 
 
 <a name="introduction"/>
@@ -32,18 +65,24 @@ This document contains the test plan of the use cases, test cases, and test desi
 
 ![image](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/master/docs/ProjectDocuments/Test%20Plan%20Document/term.PNG)
 
+<a name="2"/>
+
 # 2. FEATURES TO BE TESTED
 This section lists and gives a brief description of all the major features to be tested. For
 example, pages and processes running inside the pages. For each major feature, there will be a
 Test Design Specification added at the end of this document.
+<a name="2.1"/>
+
 ## 2.1 Graphical User Interface (GUI)
 Graphical User Interface parts used in this project. We separated the GUI in 9 page
 which are Home, Register, Login, Install, Profile, Question, Ask Question, Category and
 Admin panel. GUI parts contain testing of GUI components such as page, buttons, etc.
+<a name="2.2"/>
 ## 2.2 Database (DBS)
 This section includes test scenarios and test plans for Database. Database objects allow
 the saved records to be saved. Developers will test if the objects are not working. Testing these
 requirements will take place later in this document.
+<a name="2.3"/>
 ## 2.3 Machine Learning Program (MLP)
 This part contains test cases and test plans for ML. ML part will be tested on questions
 asked and answers received by users. The testing of this requirement will come off later in this
