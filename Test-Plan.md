@@ -37,6 +37,30 @@
       * [5.1.1.20 Question Show Comments (GUI.QUSCO_BTN)](#5.1.1.20) 
       * [5.1.1.21 Question Tags (GUI.QTAGS_BTN)](#5.1.1.21) 
       * [5.1.1.22 Question Post Answer (GUI.QUPAN_BTN)](#5.1.1.22) 
+    * [5.1.2 Test Cases](#5.1.2) 
+  * [5.2 Database(DBS)](#5.2) 
+     * [5.2.1 Subfeatures To Be Tested](#5.2.1) 
+      * [5.2.1.1 Database Queries (DBS.DBQRY)](#5.2.1.1)
+    * [5.2.2 Test Cases](#5.2.2)  
+  * [5.3 Machine Learning Program (MLP)](#5.3) 
+    * [5.3.1 Subfeatures to be tested](#5.3.1) 
+      *[5.3.1.1 Cosine Similarity (MLP.COSIM))(#5.3.3.1) 
+    * [5.3.2 Test Cases](#5.3.2) 
+* [6. DETAILED TEST CASES]
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+  *[6.1 GUI.LOGIN_BTN.01](#6.1)
+     
+
 
 
       
