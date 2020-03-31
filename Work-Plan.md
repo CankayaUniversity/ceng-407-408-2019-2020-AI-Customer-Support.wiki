@@ -1,3 +1,3 @@
 Project Work Plan
 
-![Project Work Plan](https://user-images.githubusercontent.com/40849529/68862377-62f67400-06fe-11ea-9f40-7328d7f1bd07.PNG)
+![Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-AI-Customer-Support/blob/master/docs/Updated_WorkPlan408.PNG?raw=true)
